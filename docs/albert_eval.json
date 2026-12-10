@@ -1,0 +1,87 @@
+{
+  "model_name": "ALBERT-base-v2",
+  "checkpoint": "albert/albert-base-v2",
+  "random_seed": 42,
+  "validation_metrics": {
+    "macro_f1": 0.9019210449190722
+  },
+  "test_metrics": {
+    "accuracy": 0.9288339458737053,
+    "macro_f1": 0.8911271407705875,
+    "precision": 0.9026209851209342,
+    "recall": 0.8854918085705359,
+    "inference_latency_ms_per_sample": 9.170441260000644
+  },
+  "test_examples": 2993,
+  "label_order": [
+    "sadness",
+    "joy",
+    "love",
+    "anger",
+    "fear",
+    "surprise"
+  ],
+  "per_class_f1": {
+    "sadness": 0.9593123209169054,
+    "joy": 0.9524286429644466,
+    "love": 0.8538011695906432,
+    "anger": 0.9251533742331288,
+    "fear": 0.8901098901098901,
+    "surprise": 0.7659574468085106
+  },
+  "confusion_matrix": [
+    [
+      837,
+      2,
+      1,
+      17,
+      10,
+      2
+    ],
+    [
+      6,
+      951,
+      47,
+      3,
+      3,
+      1
+    ],
+    [
+      2,
+      22,
+      219,
+      1,
+      0,
+      0
+    ],
+    [
+      15,
+      2,
+      0,
+      377,
+      12,
+      0
+    ],
+    [
+      14,
+      0,
+      1,
+      11,
+      324,
+      6
+    ],
+    [
+      2,
+      9,
+      1,
+      0,
+      23,
+      72
+    ]
+  ],
+  "model_size_mb": 46.756216,
+  "parameter_count": 11688198,
+  "training_time_seconds": 320.620637657,
+  "inference_device": "cuda:0",
+  "latency_sample_count": 100
+}
