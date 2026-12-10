@@ -1,0 +1,87 @@
+{
+  "model_name": "DeBERTa-v3-small",
+  "checkpoint": "microsoft/deberta-v3-small",
+  "random_seed": 42,
+  "validation_metrics": {
+    "macro_f1": 0.9025972943796082
+  },
+  "test_metrics": {
+    "accuracy": 0.918476445038423,
+    "macro_f1": 0.8834420092095717,
+    "precision": 0.895896213765425,
+    "recall": 0.8771407369587513,
+    "inference_latency_ms_per_sample": 12.4480695200009
+  },
+  "test_examples": 2993,
+  "label_order": [
+    "sadness",
+    "joy",
+    "love",
+    "anger",
+    "fear",
+    "surprise"
+  ],
+  "per_class_f1": {
+    "sadness": 0.9518900343642611,
+    "joy": 0.9409409409409409,
+    "love": 0.8333333333333334,
+    "anger": 0.9104665825977302,
+    "fear": 0.8809523809523809,
+    "surprise": 0.783068783068783
+  },
+  "confusion_matrix": [
+    [
+      831,
+      7,
+      0,
+      14,
+      17,
+      0
+    ],
+    [
+      12,
+      940,
+      49,
+      2,
+      5,
+      3
+    ],
+    [
+      2,
+      29,
+      210,
+      2,
+      1,
+      0
+    ],
+    [
+      20,
+      2,
+      1,
+      361,
+      22,
+      0
+    ],
+    [
+      10,
+      0,
+      0,
+      8,
+      333,
+      5
+    ],
+    [
+      2,
+      9,
+      0,
+      0,
+      22,
+      74
+    ]
+  ],
+  "model_size_mb": 567.610856,
+  "parameter_count": 141899526,
+  "training_time_seconds": 203.55259182400005,
+  "inference_device": "cuda:0",
+  "latency_sample_count": 100
+}
