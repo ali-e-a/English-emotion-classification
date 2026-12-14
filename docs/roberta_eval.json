@@ -1,0 +1,87 @@
+{
+  "model_name": "RoBERTa-base",
+  "checkpoint": "FacebookAI/roberta-base",
+  "random_seed": 42,
+  "validation_metrics": {
+    "macro_f1": 0.9040517665234047
+  },
+  "test_metrics": {
+    "accuracy": 0.9264951553625125,
+    "macro_f1": 0.8887515693432917,
+    "precision": 0.8985030593818145,
+    "recall": 0.8830129316239793,
+    "inference_latency_ms_per_sample": 25.718535000050906
+  },
+  "test_examples": 2993,
+  "label_order": [
+    "sadness",
+    "joy",
+    "love",
+    "anger",
+    "fear",
+    "surprise"
+  ],
+  "per_class_f1": {
+    "sadness": 0.95807007466973,
+    "joy": 0.950199203187251,
+    "love": 0.8467741935483871,
+    "anger": 0.9172932330827067,
+    "fear": 0.8933333333333333,
+    "surprise": 0.7668393782383419
+  },
+  "confusion_matrix": [
+    [
+      834,
+      3,
+      0,
+      12,
+      18,
+      2
+    ],
+    [
+      9,
+      954,
+      40,
+      4,
+      3,
+      1
+    ],
+    [
+      4,
+      29,
+      210,
+      1,
+      0,
+      0
+    ],
+    [
+      20,
+      1,
+      1,
+      366,
+      17,
+      1
+    ],
+    [
+      3,
+      1,
+      0,
+      9,
+      335,
+      8
+    ],
+    [
+      2,
+      9,
+      1,
+      0,
+      21,
+      74
+    ]
+  ],
+  "model_size_mb": 498.625128,
+  "parameter_count": 124650246,
+  "training_time_seconds": 764.5970542079958,
+  "inference_device": "mps:0",
+  "latency_sample_count": 100
+}
