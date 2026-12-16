@@ -1,0 +1,7 @@
+Model Name,Parameters (M),Model Size (MB),Accuracy,Precision,Recall,Macro F1,Training Time (min),Inference Latency (ms/sample)
+ALBERT-base-v2,11.69,46.76,0.9288,0.9026,0.8855,0.8911,5.34,9.17
+RoBERTa-base,124.65,498.63,0.9265,0.8985,0.883,0.8888,12.74,25.719
+DistilBERT,,255.4,0.9255,0.9105,0.8734,0.8884,4.0,10.59
+BERT-base,,417.7,0.9292,0.9258,0.863,0.8865,9.8,42.29
+DeBERTa-v3-small,141.9,567.61,0.9185,0.8959,0.8771,0.8834,3.39,12.448
+Baseline (TF-IDF + LR),0.03,0.23,0.8306,0.8584,0.7136,0.7604,0.07,0.033
