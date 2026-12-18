@@ -1,0 +1,115 @@
+{
+  "model": "distilbert-base-uncased",
+  "owner": "Abdelrahman (Person 2)",
+  "config": {
+    "seed": 42,
+    "epochs": 4,
+    "batch_size": 32,
+    "lr": 2e-05,
+    "optimizer": "AdamW",
+    "max_len": 128
+  },
+  "test_metrics": {
+    "macro_f1": 0.8883602129359738,
+    "accuracy": 0.9254928165720013,
+    "precision_macro": 0.9104953251709899,
+    "recall_macro": 0.8733559160929426,
+    "per_class_f1": {
+      "sadness": 0.9572748267898383,
+      "joy": 0.9456681350954479,
+      "love": 0.8305084745762712,
+      "anger": 0.9212121212121213,
+      "fear": 0.897119341563786,
+      "surprise": 0.7783783783783784
+    }
+  },
+  "class_names": [
+    "sadness",
+    "joy",
+    "love",
+    "anger",
+    "fear",
+    "surprise"
+  ],
+  "confusion_matrix": [
+    [
+      829,
+      8,
+      0,
+      21,
+      11,
+      0
+    ],
+    [
+      8,
+      966,
+      30,
+      6,
+      1,
+      0
+    ],
+    [
+      3,
+      44,
+      196,
+      0,
+      1,
+      0
+    ],
+    [
+      13,
+      1,
+      1,
+      380,
+      11,
+      0
+    ],
+    [
+      8,
+      3,
+      0,
+      12,
+      327,
+      6
+    ],
+    [
+      2,
+      10,
+      1,
+      0,
+      22,
+      72
+    ]
+  ],
+  "model_size_mb": 255.4,
+  "saved_weights_size_mb": 256.1,
+  "inference_latency_ms_per_sample": 10.59,
+  "latency_device": "cuda",
+  "training_time_min": 4.0,
+  "val_history": [
+    {
+      "epoch": 1.0,
+      "eval_loss": 0.223316,
+      "eval_macro_f1": 0.897803,
+      "eval_accuracy": 0.924799
+    },
+    {
+      "epoch": 2.0,
+      "eval_loss": 0.172465,
+      "eval_macro_f1": 0.898162,
+      "eval_accuracy": 0.92881
+    },
+    {
+      "epoch": 3.0,
+      "eval_loss": 0.164148,
+      "eval_macro_f1": 0.909722,
+      "eval_accuracy": 0.937834
+    },
+    {
+      "epoch": 4.0,
+      "eval_loss": 0.161154,
+      "eval_macro_f1": 0.907957,
+      "eval_accuracy": 0.936497
+    }
+  ]
+}
